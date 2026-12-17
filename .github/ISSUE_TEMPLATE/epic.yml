@@ -1,0 +1,52 @@
+name: Epic
+description: A high-level capability delivered through multiple issues.
+projects: ["datakrator/3"]
+assignees:
+  - mehmetdavut
+type: Epic
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective & Value
+      description: Why? Which problem does it solve? Describe the capability gained, not the technology.
+      placeholder: Keep it short (maximum 3 sentences).
+    validations:
+      required: true
+  
+  - type: textarea
+    id: high-level-scope
+    attributes:
+      label: High-Level Scope
+      description: What does the epic contain?
+      placeholder: Summarize in 3-5 bullets, without implementation details.
+    validations:
+      required: true
+  
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of Scope
+      description: What is explicitly excluded from this epic?
+      placeholder: Items deferred to later epics or releases.
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      description: What verifiable outcome proves this epic is complete? Not a list of its tasks.
+      value: |
+        - [ ]
+    validations:
+      required: true
+
+  - type: textarea
+    id: key-risks
+    attributes:
+      label: Key Risks
+      description: What is the biggest technical or academic risk, and how will we find out early?
+      placeholder: e.g. Persona answers may be too uniform. Compare variance on a small sample first.
+    validations:
+      required: false
