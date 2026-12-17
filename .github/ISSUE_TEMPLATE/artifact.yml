@@ -1,6 +1,5 @@
 name: Artifact
 description: Author or update an architectural artifact or ADR.
-labels: ["type:artifact"]
 projects: ["datakrator/3"]
 assignees:
   - mehmetdavut
