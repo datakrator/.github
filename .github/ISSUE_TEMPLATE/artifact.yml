@@ -1,0 +1,47 @@
+name: Artifact
+description: Author or update an architectural artifact or ADR.
+labels: ["type:artifact"]
+projects: ["datakrator/3"]
+assignees:
+  - mehmetdavut
+type: Task
+body:
+  - type: textarea
+    id: scope
+    attributes:
+      label: Artifact / Decision Scope
+      description: What does this artifact define, and which question or decision makes it necessary now?
+      placeholder: e.g. Define the technology-agnostic Vision and verifiable FURPS+ constraints, so that architecture decisions have something to be checked against.
+    validations:
+      required: true
+  
+  - type: input
+    id: target-path
+    attributes:
+      label: Target Path
+      description: Where will this artifact live in the repository?
+      placeholder: e.g. docs/01-vision.md, docs/02-supplementary-spec.md, docs/adr/0001-<short-title>.md
+    validations:
+      required: true
+      
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of Scope
+      description: What is explicitly excluded from this artifact?
+      placeholder: e.g. Technology choices; these belong in ADRs.
+    validations:
+      required: false
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      description: Quality checks for the artifact. Remove what does not apply, add what is specific.
+      value: |
+        - [ ] Every constraint is verifiable
+        - [ ] Consistent with existing artifacts and ADRs
+        - [ ] Open questions are listed, not hidden
+        - [ ] ADR only: alternatives and consequences are recorded
+    validations:
+      required: true
