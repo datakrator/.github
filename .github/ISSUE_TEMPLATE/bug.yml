@@ -1,0 +1,43 @@
+name: Bug
+description: Report unexpected behavior or a regression.
+projects: ["datakrator/3"]
+assignees:
+  - mehmetdavut
+type: Bug
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What Happened?
+      description: Describe the actual behavior and what you expected instead.
+      placeholder: e.g. LocalJsonlWriter drops manifest.json when the last sample fails; expected manifest to be written with failure count.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Steps to Reproduce
+      description: Excat command, config and seed. If it is intermittent, say how often it happens.
+      placeholder: |
+        1. Run the simulation with <config> and seed 42
+        2. Make the last sample fail
+        3. Check the output directory (3 out of 3 runs)
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant Log Output
+      description: Please copy and paste any relevant log output. This will be automatically formatted into code, so no need for backticks.
+      render: text
+  
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment / Context
+      description: Provide the run context and environment where this occurred.
+      placeholder: e.g. commit SHA, RunId, model name, Python 3.12, local vs. cloud
+    validations:
+      required: false
